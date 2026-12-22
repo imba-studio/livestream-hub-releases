@@ -1,0 +1,11 @@
+version: "0.2.0"
+files:
+  - url: "https://github.com/imba-studio/livestream-hub-releases/releases/download/v0.2.0/IMBA-Livestream-Hub-Setup-0.2.0.exe"
+    sha512: "HxyP6IGuAA6eMpgaXezDrRD3hZ7lw8ar0X9JTaABG/OCAIOmJq9oaNRK8j/c/uxbqRGbooKpoSjGebR9IwX7Jw=="
+    size: 122525823
+path: "https://github.com/imba-studio/livestream-hub-releases/releases/download/v0.2.0/IMBA-Livestream-Hub-Setup-0.2.0.exe"
+sha512: "HxyP6IGuAA6eMpgaXezDrRD3hZ7lw8ar0X9JTaABG/OCAIOmJq9oaNRK8j/c/uxbqRGbooKpoSjGebR9IwX7Jw=="
+releaseDate: "2026-12-22T15:26:56.652Z"
+releaseNotes: "- Có bộ cài Windows một cú nhấp, không cần quyền quản trị.\n- App tự tải bản cập nhật khi không có phiên live và cài khi tắt app; quay lại bản trước trong Cài đặt, thẻ Cập nhật.\n- Gỡ cài có hỏi giữ hay xoá dữ liệu trên máy."
+imbaKid: "update-20261222"
+imbaSignature: "UChO+msLluRH1EHjQcVcoU2+M1t9qApkq4wVSj3cNjGX9/rSQbZwuemywlaUome7ti711Chjl5N32p8KzMTUBw=="
